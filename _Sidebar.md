@@ -15,3 +15,4 @@
 * [Inspection and Comparison](https://github.com/databasegit/dbgit/wiki/Inspection-and-Comparison)
 * [Patching](https://github.com/databasegit/dbgit/wiki/Patching)
 * [Debugging](https://github.com/databasegit/dbgit/wiki/Debugging)
+
