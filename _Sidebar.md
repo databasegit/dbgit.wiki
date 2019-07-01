@@ -7,10 +7,10 @@
 
 **Reference**
 * Setup and Config
-* Getting and Creating Projects
+* Creating Projects
 * Basic Snapshotting
 * Branching and Merging
-* Sharing and Updating Projects
+* Sharing Projects
 * Inspection and Comparison
 * Patching
 * Debugging
