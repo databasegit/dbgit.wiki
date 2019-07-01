@@ -1,4 +1,4 @@
 ### Getting started
 
-### Building
-* Build Mongodb From Source
+**Building**
+* Build DBGit From Source
