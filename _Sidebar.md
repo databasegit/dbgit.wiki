@@ -1,4 +1,6 @@
 **Getting started**
+* Installation
+* Quick start
 
 **Building**
 * Build DBGit From Source
