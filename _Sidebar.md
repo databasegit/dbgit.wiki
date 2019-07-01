@@ -1,16 +1,16 @@
 **Getting started**
-* Installation
-* Quick start
+* [Installation](https://github.com/databasegit/dbgit/wiki/Installation)
+* [Quick start](https://github.com/databasegit/dbgit/wiki/Quick-start)
 
 **Building**
-* Build DBGit From Source
+* [Build DBGit From Source](https://github.com/databasegit/dbgit/wiki/Build-DBGit-From-Source)
 
 **Reference**
-* Setup and Config
-* Creating Projects
-* Basic Snapshotting
-* Branching and Merging
-* Sharing Projects
-* Inspection and Comparison
-* Patching
-* Debugging
+* [Setup and Config](https://github.com/databasegit/dbgit/wiki/Setup-and-Config)
+* [Creating Projects](https://github.com/databasegit/dbgit/wiki/Creating-Projects)
+* [Basic Snapshotting](https://github.com/databasegit/dbgit/wiki/Basic-Snapshotting)
+* [Branching and Merging](https://github.com/databasegit/dbgit/wiki/Branching-and-Merging)
+* [Sharing Projects](https://github.com/databasegit/dbgit/wiki/Sharing-Projects)
+* [Inspection and Comparison](https://github.com/databasegit/dbgit/wiki/Inspection-and-Comparison)
+* [Patching](https://github.com/databasegit/dbgit/wiki/Patching)
+* [Debugging](https://github.com/databasegit/dbgit/wiki/Debugging)
