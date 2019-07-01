@@ -1,1 +1,4 @@
-1
+### Getting started
+
+### Building
+* Build Mongodb From Source
