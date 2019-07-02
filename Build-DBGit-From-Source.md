@@ -7,7 +7,7 @@ Build From Source
 ## Warnings/Caveats
 
     * dbgit requires at least a Java 8 JDK
-    * You need [Maven](https://github.com/databasegit/dbgit/wiki/Install-Maven) to build dbgit
+    * You need Maven to build dbgit
 
 # Linux
 
