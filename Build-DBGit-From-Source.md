@@ -4,6 +4,11 @@ Build From Source
 * [MacOS](#MacOS)
 * [Windows](#Windows)
 
+## Warnings/Caveats
+
+    * dbgit requires at least a Java 8 JDK
+    * You need Maven to build dbgit
+
 # Linux
 
 To create distribution files run from project root directory:
