@@ -1,7 +1,7 @@
-Build DBGit From Source
+Build From Source
 
 * Linux
-* Windows
 * MacOS
+* Windows
 
-# 
+# Linux
