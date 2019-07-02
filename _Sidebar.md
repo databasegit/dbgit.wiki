@@ -4,6 +4,7 @@
 
 **Building**
 * [Build DBGit From Source](https://github.com/databasegit/dbgit/wiki/Build-DBGit-From-Source)
+* Install Maven
 
 **Reference**
 * [DBGit Specific](https://github.com/databasegit/dbgit/wiki/DBGit-Specific)
