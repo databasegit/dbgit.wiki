@@ -1,1 +1,5 @@
-# How to Install Apache Maven
+How to Install Apache Maven
+
+* [Linux](#Linux)
+* [MacOS](#MacOS)
+* [Windows](#Windows)
