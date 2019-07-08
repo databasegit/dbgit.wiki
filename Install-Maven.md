@@ -1,1 +1,1 @@
-Install Maven
+# How to Install Apache Maven
