@@ -23,7 +23,7 @@ You need to have Oracle JDBC driver in your local Maven repository to build dbgi
 
 `https://www.oracle.com/content/secure/maven/content/com/oracle/jdbc/ojdbc8/18.3.0.0/ojdbc8-18.3.0.0.jar`
 
-    run the next command:
+Run the next command:
 
 `mvn install:install-file -DgroupId=com.oracle.jdbc -DartifactId=ojdbc8 -Dversion=18.3.0.0 -Dpackaging=jar -Dfile=<Path to jar_file>/ojdbc8-18.3.0.0.jar -DgeneratePom=true`
 
