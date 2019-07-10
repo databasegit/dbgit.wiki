@@ -1,5 +1,12 @@
 ## clone      
-clone a repository into a new directory
+Clone a repository into a new directory
+
+> usage: dbgit clone [link] <remote_name> [-h] [-v] <br>
+> Example: <br>
+>     dbgit clone <link> <br>
+>  -h   Shows this help <br>
+>  -v   Outputs full log of command execution
+
 
 ## init       
 create an empty Git repository or reinitialize an existing one
