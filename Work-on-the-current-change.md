@@ -58,6 +58,17 @@ Restores db from the dbgit repository
 >  -s <arg>   Save command restore to file <br>
 >  -v         Outputs full log of command execution
 
+Restores db from the dbgit repository. <br>
+This command doesn't change database by default, it creates sql file in `<repo_folder>/.dbgit/scripts`. <br>
+Add `-r` switch to make command change database. <br>
+Switch `-s` lets you save sql script to a specific without of execution. 
+
+More Examples:
+
+> dbgit restore <br>
+> dbgit restore -r <br>
+> dbgit restore -s c:\temp\script.sql
+
 
 ## dump       
 Dumps db objects into the dbgit repository
