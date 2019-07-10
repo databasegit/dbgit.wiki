@@ -19,6 +19,7 @@ Create an empty Git repository or reinitialize an existing one
 
 ## link       
 Establishes connection with database
+> usage: dbgit link <connection_string> [-h] [-v] <br>
 > Example: <br>
 >     dbgit link jdbc:oracle:thin:@<SERVER_NAME>:<PORT>:<SID> user=<USER> password=<PASSWORD><br>
 >  -h   Shows this help<br>
