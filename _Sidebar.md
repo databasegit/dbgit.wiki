@@ -12,9 +12,3 @@
 * [Grow, mark and tweak](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history)
 * [Collaborate](https://github.com/databasegit/dbgit/wiki/Collaborate)
 
-* [Branching and Merging](https://github.com/databasegit/dbgit/wiki/Branching-and-Merging)
-* [Sharing Projects](https://github.com/databasegit/dbgit/wiki/Sharing-Projects)
-* [Inspection and Comparison](https://github.com/databasegit/dbgit/wiki/Inspection-and-Comparison)
-* [Patching](https://github.com/databasegit/dbgit/wiki/Patching)
-* [Debugging](https://github.com/databasegit/dbgit/wiki/Debugging)
-
