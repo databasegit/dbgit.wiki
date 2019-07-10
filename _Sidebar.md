@@ -9,7 +9,7 @@
 **Reference**
 * [Start a working area](https://github.com/databasegit/dbgit/wiki/Start-a-working-area)
 * [Work on the current change](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change)
-* [Grow, mark and tweak](https://github.com/databasegit/dbgit/wiki/Creating-Projects)
+* [Grow, mark and tweak](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history)
 * [Basic Snapshotting](https://github.com/databasegit/dbgit/wiki/Basic-Snapshotting)
 * [Branching and Merging](https://github.com/databasegit/dbgit/wiki/Branching-and-Merging)
 * [Sharing Projects](https://github.com/databasegit/dbgit/wiki/Sharing-Projects)
