@@ -8,7 +8,7 @@
 
 **Reference**
 * [Start a working area](https://github.com/databasegit/dbgit/wiki/Start-a-working-area)
-* [Setup and Config](https://github.com/databasegit/dbgit/wiki/Setup-and-Config)
+* [Setup and Config](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change)
 * [Creating Projects](https://github.com/databasegit/dbgit/wiki/Creating-Projects)
 * [Basic Snapshotting](https://github.com/databasegit/dbgit/wiki/Basic-Snapshotting)
 * [Branching and Merging](https://github.com/databasegit/dbgit/wiki/Branching-and-Merging)
