@@ -9,10 +9,21 @@ Clone a repository into a new directory
 
 
 ## init       
-create an empty Git repository or reinitialize an existing one
+Create an empty Git repository or reinitialize an existing one
+> usage: dbgit init  [-h] [-v] <br>
+> Example: <br>
+>     dbgit init <br>
+>  -h   Shows this help <br>
+>  -v   Outputs full log of command execution
+
 
 ## link       
 Establishes connection with database
+> Example: <br>
+>     dbgit link jdbc:oracle:thin:@<SERVER_NAME>:<PORT>:<SID> user=<USER> password=<PASSWORD><br>
+>  -h   Shows this help<br>
+>  -v   Outputs full log of command execution
+
 
 It binds `dbgit` with a database. 
 
