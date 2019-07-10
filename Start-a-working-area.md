@@ -34,11 +34,26 @@ You can reconfig `.dbignore` at any time, see Features for details
 ## synonym    
 Specifies synonym for db scheme
 
+> usage: `dbgit synonym [synonym] [schema] [-d] [-h] [-s] [-v]` <br>
+> Examples: <br>
+>     `dbgit synonym <syn> <scheme>` <br>
+>     `dbgit synonym <synonym> -d` <br>
+>     `dbgit synonym -s` <br>
+>  -d   Delete synonym <br>
+>  -h   Shows this help <br>
+>  -s   Show synonyms <br>
+>  -v   Outputs full log of command execution
+
 Will create synonym for database schemes, so you can use simple names if your db scheme has long or hard to writing name. 
 
-Example:
-
-> dbgit synonym SYNONYM_NAME ACTUAL_SCHEME_NAME
 
 ## remote     
-let you bind your local repository with remote repository
+Let you bind your local repository with remote repository
+
+> usage: `dbgit remote [command] [<params>...] [-h] [-v]`<br>
+> Examples:<br>
+>     `dbgit remote`<br>
+>     `dbgit remote add rep https://login:password@example.com/rep.git`<br>
+>     `dbgit remote remove rep`<br>
+>  -h   Shows this help<br>
+>  -v   Outputs full log of command execution
