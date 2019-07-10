@@ -7,7 +7,7 @@
 * [Install Maven](https://github.com/databasegit/dbgit/wiki/Install-Maven)
 
 **Reference**
-* [DBGit Specific](https://github.com/databasegit/dbgit/wiki/DBGit-Specific)
+* [Start a working area](https://github.com/databasegit/dbgit/wiki/DBGit-Specific)
 * [Setup and Config](https://github.com/databasegit/dbgit/wiki/Setup-and-Config)
 * [Creating Projects](https://github.com/databasegit/dbgit/wiki/Creating-Projects)
 * [Basic Snapshotting](https://github.com/databasegit/dbgit/wiki/Basic-Snapshotting)
