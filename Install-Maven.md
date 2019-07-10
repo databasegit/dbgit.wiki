@@ -6,7 +6,7 @@ How to Install Apache Maven
 
 # Linux
 
-### Installing Maven on Debian using apt is a simple, straightforward process.
+## Installing Maven on Debian.
 
 First, update the package index and install Maven by running the following command:
 > sudo apt update <br>
@@ -23,7 +23,7 @@ The output should look something like this:
 > Default locale: en_US, platform encoding: UTF-8 <br>
 > OS name: "linux", version: "4.9.0-8-amd64", arch: "amd64", family: "unix"
 
-### Install OpenJDK
+## Install OpenJDK
 
 Maven 3.3+ require JDK 1.7 or above to be installed on your system.
 
