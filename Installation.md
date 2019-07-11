@@ -4,7 +4,7 @@
 
 - You can install `dbgit` in Linux with `dbgit-install-linux.sh` file as follows:
 
-`sudo sh dbgit-install-linux.sh`
+`sh dbgit-install-linux.sh`
 
 This command will check if you have `JRE` and `Git` on your computer. If you don't, it will download and install them. 
 After that the installer will check your `PATH` system variable. 
