@@ -34,14 +34,14 @@ These are common Dbgit commands used in various situations:
 
 ### Start a working area
 |  |  |
-| ----------- | ----------- |
+| - | - |
 | [clone](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#clone)      | clone a repository into a new directory       |
 | [init](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#init)   | create an empty Git repository or reinitialize an existing one |
 |[link](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#link)|establishes connection with database|
 |[synonym](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#synonym)|specifies synonym for db scheme|
 |[remote](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#remote)|let you bind your local repository with remote repository|
 
-### work on the current change
+### Work on the current change
     status     shows current status of db objects
     add        adds db objects into the dbgit index
     reset      reset current HEAD to the specified state
@@ -49,13 +49,13 @@ These are common Dbgit commands used in various situations:
     restore    restores db from the dbgit repository
     dump       dumps db objects into the dbgit repository
 
-### grow, mark and tweak your common history
+### Grow, mark and tweak your common history
     valid      checks if dbgit data files are valid
     checkout   switch branches or restore working tree files
     commit     makes git commit
     merge      join two or more development histories together
 
-### collaborate
+### Gollaborate
     pull       fetch from and integrate with another repository or a local branch
     push       update remote refs along with associated objects
     fetch      download objects and refs from another repository
