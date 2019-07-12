@@ -1,6 +1,5 @@
 **Getting started**
 * [Installation](https://github.com/databasegit/dbgit/wiki/Installation)
-* [Quick start](https://github.com/databasegit/dbgit/wiki/Quick-start)
 
 **Building**
 * [Build DBGit From Source](https://github.com/databasegit/dbgit/wiki/Build-DBGit-From-Source)
