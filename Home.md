@@ -34,7 +34,7 @@ These are common Dbgit commands used in various situations:
 
 ### Start a working area
 |  |  |
-| - | - |
+|----------|-----------------------------|
 | [clone](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#clone)      | clone a repository into a new directory       |
 | [init](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#init)   | create an empty Git repository or reinitialize an existing one |
 |[link](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#link)|establishes connection with database|
