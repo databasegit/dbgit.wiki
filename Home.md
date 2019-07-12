@@ -42,21 +42,27 @@ These are common Dbgit commands used in various situations:
 |[remote](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#remote)|let you bind your local repository with remote repository|
 
 ### Work on the current change
-    status     shows current status of db objects
-    add        adds db objects into the dbgit index
-    reset      reset current HEAD to the specified state
-    rm         removes objects from the dbgit index
-    restore    restores db from the dbgit repository
-    dump       dumps db objects into the dbgit repository
-
+|  |  |
+| - | - |
+|[status](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#status)|shows current status of db objects|
+|[add](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#add)|adds db objects into the dbgit index|
+|[reset](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#reset)|reset current HEAD to the specified state|
+|[rm](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#rm)|removes objects from the dbgit index|
+|[restore](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#restore)|restores db from the dbgit repository|
+|[dump](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#dump)|dumps db objects into the dbgit repository|
+            
 ### Grow, mark and tweak your common history
-    valid      checks if dbgit data files are valid
-    checkout   switch branches or restore working tree files
-    commit     makes git commit
-    merge      join two or more development histories together
+|  |  |
+| - | - |
+|[valid](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#valid)|checks if dbgit data files are valid|
+|[checkout](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#checkout)|switch branches or restore working tree files|
+|[commit](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#commit)|makes git commit|
+|[merge](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#merge)|join two or more development histories together|
 
 ### Gollaborate
-    pull       fetch from and integrate with another repository or a local branch
-    push       update remote refs along with associated objects
-    fetch      download objects and refs from another repository
-
+|  |  |
+| - | - |
+|[pull](https://github.com/databasegit/dbgit/wiki/Collaborate#pull)|fetch from and integrate with another repository or a local branch|
+|[push](https://github.com/databasegit/dbgit/wiki/Collaborate#push)|update remote refs along with associated objects|
+|[fetch](https://github.com/databasegit/dbgit/wiki/Collaborate#fetch)|download objects and refs from another repository|
+          
