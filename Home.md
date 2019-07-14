@@ -26,7 +26,7 @@ Make sure your **Oracle** user have grants to next tables:
 > - DBA_TABLES<br>
 > - DBA_TAB_COLS<br>
 > - DBA_USERS<br>
-> - dba_segments
+> - DBA_SEGMENTS
 
 ## More on all the commands
 
