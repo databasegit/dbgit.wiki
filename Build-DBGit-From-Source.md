@@ -1,9 +1,5 @@
 Build From Source
 
-* [Linux](#Linux)
-* [MacOS](#MacOS)
-* [Windows](#Windows)
-
 ## Warnings/Caveats
 
     * dbgit requires at least a Java 8 JDK
