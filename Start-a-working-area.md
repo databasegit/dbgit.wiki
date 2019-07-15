@@ -29,7 +29,7 @@ Establishes connection with database
 It binds `dbgit` with a database. 
 
 This command creates `.dbignore` file that makes dbgit ignore all db objects except of user's scheme by default. 
-You can reconfig `.dbignore` at any time, see Features for details
+You can reconfig `.dbignore` at any time.
 
 ## synonym    
 Specifies synonym for db scheme
