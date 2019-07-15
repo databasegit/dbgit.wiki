@@ -1,4 +1,3 @@
-Build From Source
 
 ## Warnings/Caveats
 
