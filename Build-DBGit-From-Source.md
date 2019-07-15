@@ -9,7 +9,7 @@ Build From Source
     * dbgit requires at least a Java 8 JDK
     * You need Maven to build dbgit
 
-# Linux
+ 
 
 To create distribution files run from project root directory:
 
@@ -27,6 +27,3 @@ Run the next command:
 
 > mvn install:install-file -DgroupId=com.oracle.jdbc -DartifactId=ojdbc8 -Dversion=18.3.0.0 -Dpackaging=jar -Dfile=<Path to jar_file>/ojdbc8-18.3.0.0.jar -DgeneratePom=true
 
-# MacOS
-
-# Windows
