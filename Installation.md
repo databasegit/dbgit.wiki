@@ -20,12 +20,12 @@ You can install `dbgit` in **Linux** with `dbgit-install-linux.sh` file as follo
 
 > `sh dbgit-install-linux.sh`
 
+This command will check if you have `JRE` and `Git` on your computer. If you don't, it will download and install them. After checking and installing (if needed) `JRE` and `Git` the installer will copy `dbgit` files to the folder you set.
+
 ## MacOS
 
 You can install `dbgit` in **MacOS** with `dbgit-install-mac.sh` file as follows:
 
 > `sh dbgit-install-mac.sh`
 
-This command will check if you have `JRE` and `Git` on your computer. If you don't, it will download and install them. 
-
-After checking and installing (if needed) `JRE` and `Git` the installer will copy `dbgit` files to the folder you set.
+This command will check if you have `JRE` and `Git` on your computer. If you don't, it will download and install them. After checking and installing (if needed) `JRE` and `Git` the installer will copy `dbgit` files to the folder you set.
