@@ -69,7 +69,7 @@ These are common Dbgit commands used in various situations:
 |[commit](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#commit)|makes git commit|
 |[merge](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#merge)|join two or more development histories together|
 
-### Gollaborate
+### Collaborate
 |  |  |
 | - | - |
 |[pull](https://github.com/databasegit/dbgit/wiki/Collaborate#pull)|fetch from and integrate with another repository or a local branch|
