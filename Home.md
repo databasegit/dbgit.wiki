@@ -28,7 +28,7 @@ To bind your database with `dbgit` you need to run `dbgit link` with command lik
 > `dbgit link jdbc:oracle:thin:@192.168.1.1:1521:SCHEME user=username password=pass`<br>
 > `dbgit` is ready to use!
 
-If you are using Oracl Database, make sure your **Oracle** user have grants to next tables:
+If you are using Oracle Database, make sure your **Oracle** user have grants to next tables:
 
 > - DBA_ROLE_PRIVS<br>
 > - DBA_OBJECTS<br>
