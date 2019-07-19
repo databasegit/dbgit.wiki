@@ -57,3 +57,14 @@ Let you bind your local repository with remote repository
 >     `dbgit remote remove rep`<br>
 >  -h   Shows this help<br>
 >  -v   Outputs full log of command execution
+
+## config 
+Lets you configure `dbgit`. Example:
+> `dbgit config MAX_ROW_COUNT_FETCH=10000`
+
+You can configure follow options:
+
+> `LIMIT_FETCH` - if true `dbgit` will save table data when table has less then specific number of rows <br>
+> `MAX_ROW_COUNT_FETCH` - specifies max number of rows for table to save table data, if `LIMIT_FETCH` is true<br>
+> `LOG_ROTATE` - number of days of log rotation<br>
+> `SCRIPT_ROTATE` - number of days of sql files rotation
