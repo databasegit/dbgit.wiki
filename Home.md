@@ -37,7 +37,7 @@ If you are using Oracle Database, make sure your **Oracle** user have select pri
 
 ## More on all the commands
 
-These are common Dbgit commands used in various situations:
+These are common DBGit commands used in various situations:
 
 ### Start a working area
 |  |  |
