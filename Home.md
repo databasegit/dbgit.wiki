@@ -10,7 +10,7 @@ DBGit supports Oracle, PostgreSQL, and is intended to support other DBMS in the 
 
 ## Quick start
 
-[Install](https://github.com/databasegit/dbgit/wiki/Installation) or [build from sources ](https://github.com/databasegit/dbgit/wiki/Build-DBGit-From-Source) DBGit.
+[Install](https://github.com/databasegit/dbgit/wiki/Installation) or [build from sources ](https://github.com/databasegit/dbgit/wiki/Build-DBGit-From-Source) DBGit (Windows / macOS / Linux).
 
 First thing you need is a local Git repository, which you create as you would do it with Git:
 * clone an existing remote repository locally:
