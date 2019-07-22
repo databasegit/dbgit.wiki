@@ -27,13 +27,13 @@ Then bind the repository with DB:
 
 If you are using Oracle Database, make sure your **Oracle** user have select privileges to the next system views:
 
-> - DBA_ROLE_PRIVS<br>
-> - DBA_OBJECTS<br>
-> - DBA_SEQUENCES<br>
-> - DBA_TABLES<br>
-> - DBA_TAB_COLS<br>
-> - DBA_USERS<br>
-> - DBA_SEGMENTS
+- DBA_ROLE_PRIVS<br>
+- DBA_OBJECTS<br>
+- DBA_SEQUENCES<br>
+- DBA_TABLES<br>
+- DBA_TAB_COLS<br>
+- DBA_USERS<br>
+- DBA_SEGMENTS
 
 ## More on all the commands
 
