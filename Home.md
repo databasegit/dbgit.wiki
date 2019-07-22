@@ -12,21 +12,24 @@ DBGit supports Oracle, PostgreSQL, and is intended to support other DBMS in the 
 
 [Install](https://github.com/databasegit/dbgit/wiki/Installation) or [build from sources ](https://github.com/databasegit/dbgit/wiki/Build-DBGit-From-Source) DBGit.
 
-First thing you need to do is to create git repository and bind `dbgit` with database. To create repository you can use one of next options:
+First thing you need to do is to create Git repository and bind `dbgit` with database. 
+
+### To create repository you take steps similar to Git:
 
 > `dbgit clone https://login:password@example.com/repo.git`
 
-It does the same as `git clone`, it clones remote repository to your computer. Or you can run
+It does the same as `git clone`, clones an existing remote repository to your computer. Or you can run
 
 > `dbgit init` <br>
 > `dbgit remote add origin https://login:password@example.com/repo.git`
 
-These commands will create empty local repository and after that will bind it with remote repository. 
+It will get you an empty local repository and bind it with a remote one. 
 
-To bind your database with `dbgit` you need to run `dbgit link` with command like this:
+### To bind the repository with DB you need to run `dbgit link` with command like this:
 
 > `dbgit link jdbc:oracle:thin:@192.168.1.1:1521:SCHEME user=username password=pass`<br>
-> `dbgit` is ready to use!
+
+`dbgit` is ready to use!
 
 If you are using Oracle Database, make sure your **Oracle** user have grants to next tables:
 
