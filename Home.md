@@ -39,37 +39,29 @@ If you are using Oracle Database, make sure your **Oracle** user have select pri
 
 These are common DBGit commands used in various situations:
 
-### Start a working area
+
 |  |  |
 |----------|-----------------------------|
+|  | **Start a working area** |
 | [clone](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#clone)      | Clone a repository into a new directory       |
 | [init](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#init)   | Create an empty Git repository or reinitialize an existing one |
 |[link](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#link)| Establish connection with database|
 |[synonym](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#synonym)|Specify synonym for db scheme|
 |[remote](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#remote)|Let you bind your local repository with remote repository|
 |[config](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#config)|Let you configure dbgit|
-
-### Work on the current change
-|  |  |
-| - | - |
+| | **Work on the current change** |
 |[status](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#status)|Show current status of db objects|
 |[add](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#add)| Add db objects into the dbgit index|
 |[reset](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#reset)| Reset current HEAD to the specified state|
 |[rm](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#rm)| Remove objects from the dbgit index|
 |[restore](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#restore)| Restor db from the dbgit repository|
 |[dump](https://github.com/databasegit/dbgit/wiki/Work-on-the-current-change#dump)| Dump db objects into the dbgit repository|
-            
-### Grow, mark and tweak your common history
-|  |  |
-| - | - |
+|   | **Grow, mark and tweak your common history** |
 |[valid](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#valid)| Check if dbgit data files are valid|
 |[checkout](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#checkout)| Switch branches or restore working tree files|
 |[commit](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#commit)| Make git commit|
 |[merge](https://github.com/databasegit/dbgit/wiki/Grow,-mark-and-tweak-your-common-history#merge)| Join two or more development histories together|
-
-### Collaborate
-|  |  |
-| - | - |
+|  | **Collaborate** |
 |[pull](https://github.com/databasegit/dbgit/wiki/Collaborate#pull)| Fetch from and integrate with another repository or a local branch|
 |[push](https://github.com/databasegit/dbgit/wiki/Collaborate#push)| Update remote refs along with associated objects|
 |[fetch](https://github.com/databasegit/dbgit/wiki/Collaborate#fetch)| Download objects and refs from another repository|
