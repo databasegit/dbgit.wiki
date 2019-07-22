@@ -1,7 +1,7 @@
 ## Principles
 DBGit is intended for support of DB development processes and methods as close to those of Git as possible:
 * easy-to-create sandboxes, individual for each developer;
-* new branches for new features/fixes;
+* easy-to-create branches for new features/fixes/developers/versions;
 * CI/CD, and others.
 
 Similar to Git, you can switch between commits as needed, and get the consistent DB state, including table structure and records, views, functions and other db objects. DB migrations between commits are automatic.
