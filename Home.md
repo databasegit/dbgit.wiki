@@ -25,7 +25,7 @@ Then to bind the repository with DB you need to run `dbgit link` with command li
 
 `dbgit` is ready to use!
 
-If you are using Oracle Database, make sure your **Oracle** user have grants to next tables:
+If you are using Oracle Database, make sure your **Oracle** user have grants to the next system views:
 
 > - DBA_ROLE_PRIVS<br>
 > - DBA_OBJECTS<br>
