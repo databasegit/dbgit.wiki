@@ -50,7 +50,7 @@ These are common Dbgit commands used in various situations:
 |[link](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#link)|establishes connection with database|
 |[synonym](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#synonym)|specifies synonym for db scheme|
 |[remote](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#remote)|let you bind your local repository with remote repository|
-|[config](https://github.com/databasegit/dbgit/wiki/Start-a-working-area/_edit#config)|Lets you configure dbgit|
+|[config](https://github.com/databasegit/dbgit/wiki/Start-a-working-area#config)|Lets you configure dbgit|
 
 ### Work on the current change
 |  |  |
