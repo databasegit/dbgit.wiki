@@ -23,7 +23,7 @@ Then bind the repository with DB:
 
 > `dbgit link jdbc:oracle:thin:@192.168.1.1:1521:SCHEME user=username password=pass`<br>
 
-`dbgit` is ready to use!
+DBGit is ready to use!
 
 If you are using Oracle Database, make sure your **Oracle** user have select privileges to the next system views:
 
