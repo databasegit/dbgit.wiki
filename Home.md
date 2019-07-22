@@ -19,7 +19,7 @@ First thing you need is a local Git repository, which you create as you would do
 > `dbgit init` <br>
 > `dbgit remote add origin https://login:password@example.com/repo.git`
 
-### To bind the repository with DB you need to run `dbgit link` with command like this:
+Then to bind the repository with DB you need to run `dbgit link` with command like this:
 
 > `dbgit link jdbc:oracle:thin:@192.168.1.1:1521:SCHEME user=username password=pass`<br>
 
