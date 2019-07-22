@@ -4,7 +4,7 @@ DBGit is intended for support of DB development processes and methods as close t
 * new branches for new features/fixes;
 * CI/CD, and others.
 
-Similar to Git, you can switch between commits as needed, and get the consistent db state, including table structure and records, views, functions and other db objects. DB migrations between commits are automatic.
+Similar to Git, you can switch between commits as needed, and get the consistent DB state, including table structure and records, views, functions and other db objects. DB migrations between commits are automatic.
 
 DBGit supports Oracle, PostgreSQL, and is intended to support other DBMS in the future. It even provides cross-DBMS features to some extent: you can migrate table structure and data between different DBMSs, if needed.
 
