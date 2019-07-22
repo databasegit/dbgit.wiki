@@ -4,9 +4,9 @@ DBGit is intended for support of DB development processes and methods as close t
 * new branches for new features/fixes;
 * CI/CD, and others.
 
-Similar to Git, you can switch between commits as needed, and get the consistent db state, including table structure and records, views, fuctions and other db objects. The price of this flexibility is that you will need one db/schema for each DBGit installation: each developer will get one db/schema for his/her sandbox, and each test/production deployment instance will also get one. If you plan to use per-branch sandboxes, or any other Git usage method, you can do it.
+Similar to Git, you can switch between commits as needed, and get the consistent db state, including table structure and records, views, functions and other db objects. The price of this flexibility is that you will need one db/schema for each DBGit installation: each developer will get one db/schema for his/her sandbox, and each test/production deployment instance will also get one. If you plan to use per-branch sandboxes, or any other Git branching method, you can do it.
 
-DBGit supports Oracle, PosgreSQL, and is intended to support other DBMS. It even provides cross-DBMS features to some extent (to be extended in the future releases).
+DBGit supports Oracle, PostgreSQL, and is intended to support other DBMS in the future. It even provides cross-DBMS features to some extent (to be extended in the future releases).
 
 ## Quick start
 
