@@ -27,11 +27,11 @@ Reset current HEAD to the specified state
 >     `dbgit reset` <br>
 >     `dbgit reset -hard` <br>
 >  -h       Show this help <br>
->  -hard    reset HEAD, index and working tree <br>
->  -keep    reset HEAD but keep local changes <br>
->  -merge   reset HEAD, index and working tree <br>
->  -mixed   reset only HEAD <br>
->  -soft    reset HEAD and index <br>
+>  -hard    Reset HEAD, index and working tree <br>
+>  -keep    Reset HEAD but keep local changes <br>
+>  -merge   Reset HEAD, index and working tree <br>
+>  -mixed   Reset only HEAD <br>
+>  -soft    Reset HEAD and index <br>
 >  -v       Output full log of command execution
 
 
@@ -47,7 +47,7 @@ Remove objects from the DBGit index
 
 
 ## restore    
-Restor db from the dbgit repository
+Restor db from the DBGit repository
 
 > usage: `dbgit restore  [-h] [-r] [-s <arg>] [-v]` <br>
 > Examples: <br>
@@ -76,7 +76,7 @@ Dump db objects into the DBGit repository
 > Examples: <br>
 >     `dbgit dump` <br>
 >     `dbgit dump -a` <br>
->  -a   add files to git <br>
->  -f   dump all objects that exist in index even there didn't changes in database <br>
+>  -a   Add files to git <br>
+>  -f   Dump all objects that exist in index even there didn't changes in database <br>
 >  -h   Show this help <br>
 >  -v   Output full log of command execution
