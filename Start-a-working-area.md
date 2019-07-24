@@ -1,4 +1,4 @@
-Note for all instruction
+All commands have the general behaviour:
 
 * You can run any command with `-v` option, it will show you full log of command execution then.
 * You can create and config file `.dbignore` to ignore some of database objects `.dbignore` must be placed in repository `.dbgit` directory.
