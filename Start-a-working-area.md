@@ -4,8 +4,8 @@ Clone a repository into a new directory
 > usage: `dbgit clone [link] <remote_name> [-h] [-v]` <br>
 > Example: <br>
 >     `dbgit clone <link>` <br>
->  -h   Shows this help <br>
->  -v   Outputs full log of command execution
+>  -h   Show this help <br>
+>  -v   Output full log of command execution
 
 
 ## init       
@@ -13,8 +13,8 @@ Create an empty Git repository or reinitialize an existing one
 > usage: `dbgit init  [-h] [-v]` <br>
 > Example: <br>
 >     `dbgit init` <br>
->  -h   Shows this help <br>
->  -v   Outputs full log of command execution
+>  -h   Show this help <br>
+>  -v   Output full log of command execution
 
 
 ## link       
@@ -22,8 +22,8 @@ Establish connection with database
 > usage: `dbgit link <connection_string> [-h] [-v]` <br>
 > Example: <br>
 >     `dbgit link jdbc:oracle:thin:@<SERVER_NAME>:<PORT>:<SID> user=<USER> password=<PASSWORD>` <br>
->  -h   Shows this help<br>
->  -v   Outputs full log of command execution
+>  -h   Show this help<br>
+>  -v   Output full log of command execution
 
 
 It binds `dbgit` with a database. 
@@ -40,9 +40,9 @@ Specifiy synonym for db scheme
 >     `dbgit synonym <synonym> -d` <br>
 >     `dbgit synonym -s` <br>
 >  -d   Delete synonym <br>
->  -h   Shows this help <br>
+>  -h   Show this help <br>
 >  -s   Show synonyms <br>
->  -v   Outputs full log of command execution
+>  -v   Output full log of command execution
 
 Will create synonym for database schemes, so you can use simple names if your db scheme has long or hard to writing name. 
 
@@ -55,8 +55,8 @@ Let you bind your local repository with remote repository
 >     `dbgit remote`<br>
 >     `dbgit remote add rep https://login:password@example.com/rep.git`<br>
 >     `dbgit remote remove rep`<br>
->  -h   Shows this help<br>
->  -v   Outputs full log of command execution
+>  -h   Show this help<br>
+>  -v   Output full log of command execution
 
 ## config 
 Let you configure `dbgit`. Example:
@@ -65,6 +65,6 @@ Let you configure `dbgit`. Example:
 You can configure follow options:
 
 > `LIMIT_FETCH` - if true `dbgit` will save table data when table has less then specific number of rows <br>
-> `MAX_ROW_COUNT_FETCH` - specifies max number of rows for table to save table data, if `LIMIT_FETCH` is true<br>
+> `MAX_ROW_COUNT_FETCH` - specifiy max number of rows for table to save table data, if `LIMIT_FETCH` is true<br>
 > `LOG_ROTATE` - number of days of log rotation<br>
 > `SCRIPT_ROTATE` - number of days of sql files rotation
