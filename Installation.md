@@ -1,4 +1,4 @@
-Download the app from the official **dbgit** site. [Download link](http://databasegit.com/download/release/dbgit-0.2.2.ad0b0df.zip) 
+Download the app from the official **dbgit** site. [Download link](http://databasegit.com/download/release/dbgit-0.3.0.4b85c2d.zip) 
 
 Unzip the archive in your working folder.
 
