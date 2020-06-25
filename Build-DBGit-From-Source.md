@@ -8,7 +8,7 @@
 
 To create distribution files run from project root directory:
 
-> $ mvn package appassembler:assemble
+> $ mvn package appassembler:assemble -D skipTests
 
 After that you will get target/dbgit folder that contains the tool ready to install
 
